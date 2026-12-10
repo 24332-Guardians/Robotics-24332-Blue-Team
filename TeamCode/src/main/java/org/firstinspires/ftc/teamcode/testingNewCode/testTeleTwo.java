@@ -33,7 +33,7 @@ public class testTeleTwo extends OpMode {
          * Takes in input every time this loops
          */
         double x = gamepad1.left_stick_x;
-        double y = gamepad1.left_stick_y;
+        double y = -gamepad1.left_stick_y;
         double rx = gamepad1.right_stick_x;
         double intakeStrength = gamepad1.right_trigger - gamepad1.left_trigger;
         boolean launchOn = gamepad1.right_bumper;

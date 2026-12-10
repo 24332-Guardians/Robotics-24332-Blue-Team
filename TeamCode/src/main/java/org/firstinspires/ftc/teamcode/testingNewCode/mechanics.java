@@ -185,7 +185,7 @@ public class mechanics {
         }
     }
 
-    public void flywheelToLaunch(double speed, double intakeStrength) {
+    public void flywheelToLaunch(double speed, double currentIntakeStrength) {
         /*
          * ---------- Set Flywheel and then launch ----------
          */
@@ -195,7 +195,7 @@ public class mechanics {
         if (Flywheel.getVelocity() >= (speed * 0.9)) {
             LOuttakeServo.setPower(0.75);
             ROuttakeServo.setPower(0.75);
-            Intake.setPower(Math.min(intakeStrength + 0.5, 1));
+            Intake.setPower(Math.min(currentIntakeStrength + 0.5, 1));
         }
         else {
             LOuttakeServo.setPower(0.0);
