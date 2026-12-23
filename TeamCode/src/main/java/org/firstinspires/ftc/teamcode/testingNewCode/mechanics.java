@@ -66,8 +66,8 @@ public class mechanics {
 
         // Tells the imu what direction the robot controller is facing
         RevHubOrientationOnRobot RevOrientation = new RevHubOrientationOnRobot(
-                RevHubOrientationOnRobot.LogoFacingDirection.RIGHT,
-                RevHubOrientationOnRobot.UsbFacingDirection.FORWARD
+                RevHubOrientationOnRobot.LogoFacingDirection.LEFT,
+                RevHubOrientationOnRobot.UsbFacingDirection.UP
         );
 
         imu.initialize(new IMU.Parameters(RevOrientation));
@@ -81,9 +81,14 @@ public class mechanics {
         LIntakeServo.setDirection(DcMotorSimple.Direction.FORWARD);
         RIntakeServo.setDirection(DcMotorSimple.Direction.REVERSE);
 
-        Flywheel.setDirection(DcMotorSimple.Direction.REVERSE);
+        Flywheel.setDirection(DcMotorSimple.Direction.FORWARD);
         LOuttakeServo.setDirection(DcMotorSimple.Direction.FORWARD);
         ROuttakeServo.setDirection(DcMotorSimple.Direction.FORWARD);
+
+        FRMotor.setDirection(DcMotorSimple.Direction.FORWARD);
+        FLMotor.setDirection(DcMotorSimple.Direction.FORWARD);
+        BRMotor.setDirection(DcMotorSimple.Direction.REVERSE);
+        BLMotor.setDirection(DcMotorSimple.Direction.REVERSE);
 
         /*
          * ---------- Setting Run Mode For The Motors ----------
@@ -106,6 +111,8 @@ public class mechanics {
          * ---------- Setting Zero Power Behavior For Drivetrain ----------
          * Stops the motor from spinning when no power is being applied to the motors
          */
+
+        Flywheel.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.FLOAT);
 
         FRMotor.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
         FLMotor.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
