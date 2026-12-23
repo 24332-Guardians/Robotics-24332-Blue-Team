@@ -15,7 +15,7 @@ public class testTeleTwo extends OpMode {
 
     // ----- Constants ----- //
     public static final boolean AUTOMATIC_SHOOTING = true;
-    public static final double FLYWHEEL_TARGET_RPM = 1400.0;
+    public static final double FLYWHEEL_TARGET_RPM = 1000.0;
     public static final double TICKS_PER_REV = 28.0;
     public static final double TARGET_TICKS_PER_SEC = (FLYWHEEL_TARGET_RPM/60) * TICKS_PER_REV;
 

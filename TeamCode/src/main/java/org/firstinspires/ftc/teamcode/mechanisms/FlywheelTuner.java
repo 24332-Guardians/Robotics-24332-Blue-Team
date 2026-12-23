@@ -12,7 +12,7 @@ public class FlywheelTuner extends OpMode {
 
     private static final double TICKS_PER_REV = 28.0;
     private static final double LOW_RPM = 1000;
-    private static final double HIGH_RPM = 2700;
+    private static final double HIGH_RPM = 1400;
     private static final double[] STEPS = {10, 1, 0.1};
 
     private DcMotorEx flywheel;
