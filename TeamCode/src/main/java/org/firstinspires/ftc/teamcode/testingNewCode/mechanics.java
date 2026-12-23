@@ -100,7 +100,7 @@ public class mechanics {
         Intake.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
 
         Flywheel.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
-        Flywheel.setPIDFCoefficients(DcMotor.RunMode.RUN_USING_ENCODER, new PIDFCoefficients(40, 0, 0, 12.5));
+        //Flywheel.setPIDFCoefficients(DcMotor.RunMode.RUN_USING_ENCODER, new PIDFCoefficients(40, 0, 0, 12.5));
 
         FRMotor.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
         FLMotor.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
